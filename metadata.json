@@ -1,0 +1,6 @@
+{
+  "name": "Formulário de Solicitações TI",
+  "description": "Formulário para outros setores enviarem solicitações e chamados ao setor de TI direto para a planilha do Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
